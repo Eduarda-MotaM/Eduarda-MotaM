@@ -1,4 +1,4 @@
-### Oi, eu sou a Duda 👋
+### Oi, eu sou a Eduarda 👋
 
 Recrutadora na **byecar**, com foco em **Talent Acquisition** e **Employer Branding**.
 
